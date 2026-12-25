@@ -1,0 +1,471 @@
+[
+  {
+    "name": "Aloo Sabzi",
+    "emoji": "🥔",
+    "time": 25,
+    "veg": true,
+    "ingredients": [
+      "aloo",
+      "pyaaz",
+      "tamatar",
+      "jeera"
+    ],
+    "steps": [
+      "Heat oil, fry jeera and chopped pyaaz.",
+      "Add tamatar, namak, haldi and lal mirch; cook till soft.",
+      "Add cubed aloo, cover and cook 15 minutes."
+    ]
+  },
+  {
+    "name": "Jeera Rice",
+    "emoji": "🍚",
+    "time": 25,
+    "veg": true,
+    "ingredients": [
+      "chawal",
+      "jeera",
+      "ghee"
+    ],
+    "steps": [
+      "Rinse chawal and soak 10 minutes.",
+      "Fry jeera in ghee, add chawal and paani.",
+      "Cook covered until the water is absorbed."
+    ]
+  },
+  {
+    "name": "Dal Tadka",
+    "emoji": "🍲",
+    "time": 35,
+    "veg": true,
+    "ingredients": [
+      "toor dal",
+      "pyaaz",
+      "tamatar",
+      "lehsun",
+      "jeera"
+    ],
+    "steps": [
+      "Pressure cook dal with haldi and namak.",
+      "Fry jeera, lehsun, pyaaz and tamatar in oil.",
+      "Pour this tadka over the dal and simmer 5 minutes."
+    ]
+  },
+  {
+    "name": "Kanda Poha",
+    "emoji": "🥣",
+    "time": 20,
+    "veg": true,
+    "ingredients": [
+      "poha",
+      "pyaaz",
+      "aloo",
+      "moongfali",
+      "nimbu",
+      "rai",
+      "curry patta"
+    ],
+    "steps": [
+      "Rinse poha and let it rest.",
+      "Fry rai, curry patta, moongfali, pyaaz and aloo.",
+      "Add haldi, namak and poha; toss 3 minutes and add nimbu."
+    ]
+  },
+  {
+    "name": "Egg Bhurji",
+    "emoji": "🍳",
+    "time": 15,
+    "veg": false,
+    "ingredients": [
+      "anda",
+      "pyaaz",
+      "tamatar",
+      "hari mirch"
+    ],
+    "steps": [
+      "Fry pyaaz and hari mirch in oil.",
+      "Add tamatar, haldi and lal mirch.",
+      "Pour in beaten anda and scramble until set."
+    ]
+  },
+  {
+    "name": "Paneer Bhurji",
+    "emoji": "🧀",
+    "time": 20,
+    "veg": true,
+    "ingredients": [
+      "paneer",
+      "pyaaz",
+      "tamatar",
+      "hari mirch"
+    ],
+    "steps": [
+      "Fry pyaaz and hari mirch till golden.",
+      "Add tamatar and spices; cook till mushy.",
+      "Crumble in paneer and cook 4 minutes."
+    ]
+  },
+  {
+    "name": "Aloo Paratha",
+    "emoji": "🫓",
+    "time": 35,
+    "veg": true,
+    "ingredients": [
+      "atta",
+      "aloo",
+      "hari mirch",
+      "ghee"
+    ],
+    "steps": [
+      "Knead atta with paani into a soft dough.",
+      "Mash boiled aloo with hari mirch, namak and lal mirch.",
+      "Stuff, roll and cook on a tawa with ghee."
+    ]
+  },
+  {
+    "name": "Masala Noodles",
+    "emoji": "🍜",
+    "time": 15,
+    "veg": true,
+    "ingredients": [
+      "noodles",
+      "pyaaz",
+      "tamatar",
+      "gajar"
+    ],
+    "steps": [
+      "Boil noodles and drain.",
+      "Fry pyaaz, gajar and tamatar with spices.",
+      "Toss in the noodles and cook 2 minutes."
+    ]
+  },
+  {
+    "name": "Veg Pulao",
+    "emoji": "🍛",
+    "time": 35,
+    "veg": true,
+    "ingredients": [
+      "chawal",
+      "matar",
+      "gajar",
+      "aloo",
+      "pyaaz",
+      "jeera"
+    ],
+    "steps": [
+      "Fry jeera and pyaaz in oil.",
+      "Add chopped matar, gajar and aloo; cook 5 minutes.",
+      "Add soaked chawal, paani and namak; cook covered 15 minutes."
+    ]
+  },
+  {
+    "name": "Rajma Chawal",
+    "emoji": "🫘",
+    "time": 50,
+    "veg": true,
+    "ingredients": [
+      "rajma",
+      "chawal",
+      "pyaaz",
+      "tamatar",
+      "lehsun"
+    ],
+    "steps": [
+      "Pressure cook soaked rajma until soft.",
+      "Make a masala of pyaaz, lehsun and tamatar.",
+      "Simmer rajma in the masala for 15 minutes; serve with chawal."
+    ]
+  },
+  {
+    "name": "Chole",
+    "emoji": "🥘",
+    "time": 45,
+    "veg": true,
+    "ingredients": [
+      "chana",
+      "pyaaz",
+      "tamatar",
+      "lehsun",
+      "adrak"
+    ],
+    "steps": [
+      "Pressure cook soaked chana with namak.",
+      "Fry pyaaz, lehsun, adrak and tamatar with spices.",
+      "Add chana and simmer 15 minutes."
+    ]
+  },
+  {
+    "name": "Dahi Raita",
+    "emoji": "🥛",
+    "time": 5,
+    "veg": true,
+    "ingredients": [
+      "dahi",
+      "kheera",
+      "jeera"
+    ],
+    "steps": [
+      "Whisk dahi until smooth.",
+      "Mix in grated kheera and namak.",
+      "Top with roasted jeera powder."
+    ]
+  },
+  {
+    "name": "Rava Upma",
+    "emoji": "🥣",
+    "time": 20,
+    "veg": true,
+    "ingredients": [
+      "suji",
+      "pyaaz",
+      "gajar",
+      "rai",
+      "curry patta",
+      "hari mirch"
+    ],
+    "steps": [
+      "Dry roast suji and set aside.",
+      "Fry rai, curry patta, hari mirch, pyaaz and gajar.",
+      "Add hot paani and namak, stir in suji and cover 3 minutes."
+    ]
+  },
+  {
+    "name": "Besan Chilla",
+    "emoji": "🥞",
+    "time": 20,
+    "veg": true,
+    "ingredients": [
+      "besan",
+      "pyaaz",
+      "tamatar",
+      "hari mirch"
+    ],
+    "steps": [
+      "Make a batter of besan, paani, namak and haldi.",
+      "Mix in chopped pyaaz, tamatar and hari mirch.",
+      "Spread on a hot tawa and cook both sides."
+    ]
+  },
+  {
+    "name": "Bread Omelette",
+    "emoji": "🍞",
+    "time": 10,
+    "veg": false,
+    "ingredients": [
+      "bread",
+      "anda",
+      "pyaaz",
+      "hari mirch"
+    ],
+    "steps": [
+      "Beat anda with pyaaz, hari mirch and namak.",
+      "Pour on a hot pan.",
+      "Place bread on top, flip and toast both sides."
+    ]
+  },
+  {
+    "name": "Palak Paneer",
+    "emoji": "🥬",
+    "time": 35,
+    "veg": true,
+    "ingredients": [
+      "palak",
+      "paneer",
+      "pyaaz",
+      "tamatar",
+      "lehsun"
+    ],
+    "steps": [
+      "Blanch palak and blend smooth.",
+      "Fry pyaaz, lehsun and tamatar with spices.",
+      "Add the palak puree and paneer; simmer 8 minutes."
+    ]
+  },
+  {
+    "name": "Matar Paneer",
+    "emoji": "🍛",
+    "time": 35,
+    "veg": true,
+    "ingredients": [
+      "matar",
+      "paneer",
+      "pyaaz",
+      "tamatar"
+    ],
+    "steps": [
+      "Blend fried pyaaz and tamatar into a paste.",
+      "Cook the paste with spices for 8 minutes.",
+      "Add matar and paneer, simmer 10 minutes."
+    ]
+  },
+  {
+    "name": "Bhindi Fry",
+    "emoji": "🥒",
+    "time": 25,
+    "veg": true,
+    "ingredients": [
+      "bhindi",
+      "pyaaz",
+      "jeera"
+    ],
+    "steps": [
+      "Wash, dry well and slice bhindi.",
+      "Fry jeera and pyaaz, then add bhindi.",
+      "Cook uncovered on medium heat until crisp, with namak and lal mirch."
+    ]
+  },
+  {
+    "name": "Moong Dal Khichdi",
+    "emoji": "🍲",
+    "time": 30,
+    "veg": true,
+    "ingredients": [
+      "chawal",
+      "moong dal",
+      "jeera",
+      "ghee"
+    ],
+    "steps": [
+      "Rinse chawal and moong dal together.",
+      "Fry jeera in ghee, add dal, chawal, haldi and namak.",
+      "Add paani and pressure cook for 3 whistles."
+    ]
+  },
+  {
+    "name": "Veg Sandwich",
+    "emoji": "🥪",
+    "time": 10,
+    "veg": true,
+    "ingredients": [
+      "bread",
+      "tamatar",
+      "kheera",
+      "pyaaz",
+      "butter"
+    ],
+    "steps": [
+      "Butter the bread slices.",
+      "Layer sliced tamatar, kheera and pyaaz with namak.",
+      "Close and toast or serve cold."
+    ]
+  },
+  {
+    "name": "Chicken Curry",
+    "emoji": "🍗",
+    "time": 50,
+    "veg": false,
+    "ingredients": [
+      "chicken",
+      "pyaaz",
+      "tamatar",
+      "adrak",
+      "lehsun",
+      "dahi"
+    ],
+    "steps": [
+      "Marinate chicken with dahi, haldi and namak.",
+      "Fry pyaaz, adrak, lehsun and tamatar into a masala.",
+      "Add chicken and paani; simmer 25 minutes."
+    ]
+  },
+  {
+    "name": "Veg Fried Rice",
+    "emoji": "🍚",
+    "time": 20,
+    "veg": true,
+    "ingredients": [
+      "chawal",
+      "gajar",
+      "matar",
+      "pyaaz",
+      "soy sauce"
+    ],
+    "steps": [
+      "Use cold, cooked chawal.",
+      "Stir fry pyaaz, gajar and matar on high heat.",
+      "Add chawal and soy sauce; toss 3 minutes."
+    ]
+  },
+  {
+    "name": "Lauki Sabzi",
+    "emoji": "🥒",
+    "time": 25,
+    "veg": true,
+    "ingredients": [
+      "lauki",
+      "tamatar",
+      "jeera"
+    ],
+    "steps": [
+      "Fry jeera, then add chopped tamatar and spices.",
+      "Add cubed lauki.",
+      "Cover and cook 15 minutes until soft."
+    ]
+  },
+  {
+    "name": "Gajar Halwa",
+    "emoji": "🥕",
+    "time": 45,
+    "veg": true,
+    "ingredients": [
+      "gajar",
+      "doodh",
+      "cheeni",
+      "ghee"
+    ],
+    "steps": [
+      "Grate gajar and cook in ghee for 5 minutes.",
+      "Add doodh and cook until it thickens.",
+      "Stir in cheeni and cook until dry and glossy."
+    ]
+  },
+  {
+    "name": "Suji Halwa",
+    "emoji": "🍮",
+    "time": 15,
+    "veg": true,
+    "ingredients": [
+      "suji",
+      "cheeni",
+      "ghee",
+      "doodh"
+    ],
+    "steps": [
+      "Roast suji in ghee until golden.",
+      "Add hot doodh and paani carefully.",
+      "Stir in cheeni and cook until thick."
+    ]
+  },
+  {
+    "name": "Tomato Soup",
+    "emoji": "🍅",
+    "time": 25,
+    "veg": true,
+    "ingredients": [
+      "tamatar",
+      "pyaaz",
+      "lehsun",
+      "butter"
+    ],
+    "steps": [
+      "Cook pyaaz, lehsun and tamatar in butter.",
+      "Add paani and simmer 10 minutes.",
+      "Blend, strain and season with namak and pepper."
+    ]
+  },
+  {
+    "name": "Aloo Jeera",
+    "emoji": "🥔",
+    "time": 20,
+    "veg": true,
+    "ingredients": [
+      "aloo",
+      "jeera",
+      "hari mirch"
+    ],
+    "steps": [
+      "Boil and cube aloo.",
+      "Fry jeera and hari mirch.",
+      "Add aloo, namak, haldi and toss 5 minutes."
+    ]
+  }
+]
