@@ -1,5 +1,5 @@
 // Change this to your deployed backend URL after deployment
-const API_URL = 'http://localhost:5000/api';
+const API_URL = 'https://fridge-to-recipe-y2ae.onrender.com/api';
 let VOCAB = [];
 let MATCHES = [];
 const QUICK = ['aloo','pyaaz','tamatar','anda','paneer','chawal','atta','dahi','matar','gajar','lehsun','hari mirch','bread','doodh','besan','suji'];
